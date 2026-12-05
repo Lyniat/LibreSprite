@@ -54,9 +54,9 @@ You'll need the following dependencies to compile LibreSprite:
 
 ### Linux dependencies
 
-Debian/Ubuntu:
+Debian/Ubuntu/Raspberry Pi:
 
-    sudo apt-get install cmake g++ libfreetype6-dev libgif-dev libgtest-dev libjpeg-dev libpixman-1-dev libpng-dev libsdl2-dev libsdl2-image-dev libtinyxml2-dev libnode-dev ninja-build zlib1g-dev libarchive-dev
+    sudo apt-get install cmake g++ libfreetype6-dev libgif-dev libgtest-dev libjpeg-dev libpixman-1-dev libpng-dev libsdl3-dev libsdl3-image-dev libtinyxml2-dev libnode-dev ninja-build zlib1g-dev libarchive-dev libssl-dev
 
 Fedora:
 
