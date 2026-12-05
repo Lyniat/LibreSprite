@@ -2,7 +2,7 @@
 [![Linux](https://github.com/LibreSprite/LibreSprite/actions/workflows/cmakeLinux.yml/badge.svg)](https://github.com/LibreSprite/LibreSprite/actions/workflows/cmakeLinux.yml) [![Windows x64](https://github.com/LibreSprite/LibreSprite/actions/workflows/cmakeWin64.yml/badge.svg?branch=master)](https://github.com/LibreSprite/LibreSprite/actions/workflows/cmakeWin64.yml) [![MacOS](https://github.com/LibreSprite/LibreSprite/actions/workflows/cmakeMacOs.yml/badge.svg)](https://github.com/LibreSprite/LibreSprite/actions/workflows/cmakeMacOs.yml) [![Android](https://github.com/LibreSprite/LibreSprite/actions/workflows/cmakeAndroid.yml/badge.svg)](https://github.com/LibreSprite/LibreSprite/actions/workflows/cmakeAndroid.yml)
 
 ## About this fork
-- Changes are on the ``raspberry-pi`` branch.
+- Changes are on the ``raspberry-pi`` [branch](https://github.com/Lyniat/LibreSprite/tree/raspberry-pi).
 - Added small changes to get this compiled on a Raspberry Pi 5 with Debian 13 (Trixie).
 - [Install missing dependencies](INSTALL.md) and run ``build_raspberrypi_arm64.sh``.
 
